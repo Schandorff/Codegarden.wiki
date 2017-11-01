@@ -6,13 +6,13 @@ The subject is to produce a web application for Umbraco's yearly event called co
 
 The initial project description is very short and looks like this:
 
-_Make a web app for codegarden 2018:_
-* **Program**
-* **Who is HQ and what do they look like.**
-* **Presenting Odense DOK5000 and other communication for the participants of the event.**
-* **Map of Odense, bars, restaurants etc.**
-* **Polls, awards etc.**
-* **More ideas will be appreciated.**
+**_Make a web app for codegarden 2018:_**
+* Program
+* Who is HQ and what do they look like.
+* Presenting Odense DOK5000 and other communication for the participants of the event.
+* Map of Odense, bars, restaurants etc.
+* Polls, awards etc.
+* More ideas will be appreciated.
 
 **Formal school requirements**
 
