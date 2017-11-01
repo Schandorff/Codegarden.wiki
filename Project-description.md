@@ -19,19 +19,23 @@ _1st semester case_
 
 For your 1st semester project, you will have to find a company in which you can make a web
 based production for.
+
 The specific requirements for this production should include:
+
 The production will require a well thought through user interface with focus on user
 experience.
+
 The production will need a front end part, including a Javascript based core with
 asynchronous request to a server.
-● The backend need to support the frontend and have to support both async request
+The backend need to support the frontend and have to support both async request
 and regular web content requests.
-● The backend needs also to receive, handle and present data from a third party
+The backend needs also to receive, handle and present data from a third party
 CMS-based website, which delivers data through an API
-● The backend needs also to send data to a third party CMS-based website through an
+The backend needs also to send data to a third party CMS-based website through an
 API
+
 Handin and other requirements
-● The production will have to be handed in to a public Git repository.
+The production will have to be handed in to a public Git repository.
 ● The production also have to be handed in on Wiseflow as a zip.
 ● The report must be handed in on Wiseflow
 ● The report have to comply with the formal rules (mentioned below or in curriculum
