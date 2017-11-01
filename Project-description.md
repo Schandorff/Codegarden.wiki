@@ -5,12 +5,14 @@ This project is the 1st semester project on the Top up bachelor programme "web d
 The subject is to produce a web application for Umbraco's yearly event called codegarden (2018).
 
 The initial project description is very short and looks like this:
-Program
-Who is HQ and what do they look like.
-Presenting Odense DOK5000 and other communication for the participants of the event 
-Map of Odense, bars, restaurants etc.
-Polls, awards etc.
-More ideas will be appreciated.
+
+**Make a web app for codegarden 2018:**
+* **Program**
+* **Who is HQ and what do they look like.**
+* **Presenting Odense DOK5000 and other communication for the participants of the event **
+* **Map of Odense, bars, restaurants etc.**
+* **Polls, awards etc.**
+* **More ideas will be appreciated.**
 
 1st semester case
 For your 1st semester project, you will have to find a company in which you can make a web
