@@ -9,18 +9,20 @@ The initial project description is very short and looks like this:
 **Make a web app for codegarden 2018:**
 * **Program**
 * **Who is HQ and what do they look like.**
-* **Presenting Odense DOK5000 and other communication for the participants of the event **
+* **Presenting Odense DOK5000 and other communication for the participants of the event.**
 * **Map of Odense, bars, restaurants etc.**
 * **Polls, awards etc.**
 * **More ideas will be appreciated.**
 
-1st semester case
+**The formal school requirements are:**
+_1st semester case_
+
 For your 1st semester project, you will have to find a company in which you can make a web
 based production for.
 The specific requirements for this production should include:
-● The production will require a well thought through user interface with focus on user
+The production will require a well thought through user interface with focus on user
 experience.
-● The production will need a front end part, including a Javascript based core with
+The production will need a front end part, including a Javascript based core with
 asynchronous request to a server.
 ● The backend need to support the frontend and have to support both async request
 and regular web content requests.
