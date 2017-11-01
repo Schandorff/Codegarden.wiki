@@ -19,9 +19,7 @@ _1st semester case_
 
 For your 1st semester project, you will have to find a company in which you can make a web
 based production for.
-
 The specific requirements for this production should include:
-
 The production will require a well thought through user interface with focus on user
 experience.
 
