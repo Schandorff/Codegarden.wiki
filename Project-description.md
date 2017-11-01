@@ -36,14 +36,10 @@ API
 * The production will have to be handed in to a public Git repository.
 * The production also have to be handed in on Wiseflow as a zip.
 * The report must be handed in on Wiseflow
-* The report have to comply with the formal rules (mentioned below or in curriculum
-2016)
-* The project is a group project and you will be placed in groups based on 16
-personalities.
-* Each group should point out a scrum master (remember this person delegate work,
-he do not working more than the rest of the group).
-* The report length have to be maximum 10 pages and 2 pages for each member.
-E.g. 4 members will hand in maximum 18 pages.
+* The report have to comply with the formal rules (mentioned below or in curriculum 2016)
+* The project is a group project and you will be placed in groups based on 16 personalities.
+* Each group should point out a scrum master (remember this person delegate work, he do not work more than the rest of the group).
+* The report length have to be maximum 10 pages + 2 pages for each member. E.g. 4 members will hand in maximum 18 pages.
 
 **Dates**
 
@@ -54,20 +50,15 @@ E.g. 4 members will hand in maximum 18 pages.
 
 * It is the student's responsibility that the Git repository is accessible at the exam date
 * It is the student's responsibility to ensure that the needs are meet in each company.
-* The student is also in charge of ensuring access to server and client part of the
-running website.
+* The student is also in charge of ensuring access to server and client part of the running website.
 * Do not hand in, in other formats than Git on Wiseflow.
 
 **Formal Requirements from curriculum**
 
 * A standard page is 2400 characters, including spaces and footnotes.
-* The front page, table of contents, models, illustrations, bibliography and appendices
-are not
-included in the 2400 characters and does not count towards the maximum amount of
-pages.
+* The front page, table of contents, models, illustrations, bibliography and appendices are not included in the 2400 characters and does not count towards the maximum amount of pages.
 * Appendices are not included in the grading evaluation.
-In order to assess the student’s individual performances it must be evident from the table of
-contents which paragraphs each individual student has composed.
+* In order to assess the student’s individual performances it must be evident from the table of contents which paragraphs each individual student has composed.
 
 
 
